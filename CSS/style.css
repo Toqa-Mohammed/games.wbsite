@@ -1,0 +1,486 @@
+/* GLOBAL */
+:root {
+  --primary-color: rgb(203, 254, 28);
+}
+
+h1,
+p,
+span {
+  color: white;
+}
+
+body {
+  font-family: "Days One", sans-serif;
+
+}
+
+
+/* NAVBAR START */
+.navbar-brand:hover {
+  color: var(--primary-color);
+}
+
+.nav-link {
+  color: white;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+.navbar-brand {
+  color: var(--primary-color);
+}
+
+.icon-gamebad {
+  color: var(--primary-color);
+  width: 35px;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--primary-color);
+}
+
+button {
+  background-color: var(--primary-color);
+  width: 100px;
+  height: 40px;
+}
+
+.nav-link i {
+  color: var(--primary-color);
+}
+
+
+
+/* HERO_SECTION STYLING  */
+.hero-section {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(4, 4, 4, 0.8), rgba(8, 5, 5, 0.8)), url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content h1 {
+  font-family: "Days One", sans-serif;
+  font-weight: 700;
+
+}
+
+.hero-content span {
+  color: var(--primary-color);
+}
+
+.img-fluid {
+  height: 600px;
+  width: fit-content;
+  border: var(--primary-color), 4px, solid;
+  border-radius: 5px;
+}
+
+.btn-success {
+  color: black;
+  background-color: var(--primary-color);
+  height: 170 px;
+  width: 200px;
+  transition: --primary-color 0.3s ease;
+
+}
+
+.btn-outline-success {
+  color: var(--primary-color);
+  border: var(--primary-color), 2px, solid;
+  height: 170 px;
+  width: 200px;
+}
+
+.btn-success:hover {
+  background-color: var(--primary-color);
+  color: black
+}
+
+.btn-outline-success:hover {
+  background-color: var(--primary-color);
+  color: black;
+}
+
+.trophy-icon {
+  color: var(--primary-color);
+}
+
+/* =========OUR GAMES SECTION========== */
+
+
+
+.section-title small {
+
+  color: var(--primary-color);
+
+  letter-spacing: 2px;
+
+}
+
+
+
+.game-card {
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.game-card img {
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+
+}
+
+.overlay {
+
+
+  inset: 0;
+
+  background: linear-gradient(to top, rgba(0, 255, 100, 0.5), transparent);
+
+  opacity: 0;
+
+  transition: 0.5s;
+
+}
+
+.content {
+
+  bottom: 0;
+
+  left: 0;
+
+  padding: 15px;
+
+  color: black;
+
+  transform: translateY(40px);
+
+  opacity: 0;
+
+  transition: 0.5s;
+
+}
+
+.badge-custom {
+
+  background: rgba(0, 0, 0, 0.6);
+
+  color: var(--primary-color);
+
+  padding: 5px 12px;
+
+  border-radius: 20px;
+
+  margin-right: 5px;
+
+  font-size: 12px;
+
+}
+
+
+
+.game-card:hover img {
+
+  transform: scale(1.1);
+
+}
+
+.game-card:hover .overlay {
+
+  opacity: 1;
+
+}
+
+.game-card:hover .content {
+
+  transform: translateY(0);
+
+  opacity: 1;
+
+}
+
+
+
+.carousel-control-prev-icon,
+
+.carousel-control-next-icon {
+
+  background-color: rgba(0, 0, 0, 0.6);
+
+  border-radius: 50%;
+
+  padding: 15px;
+
+}
+
+
+.custom-btn {
+
+  border: 2px solid var(--primary-color);
+
+  color: var(--primary-color);
+
+  transition: 0.3s;
+
+}
+
+.custom-btn:hover {
+
+  background-color: var(--primary-color);
+  color: black;
+
+}
+
+/* =============What We Do SECTION  ===========*/
+
+.subtitle {
+
+  color: var(--primary-color);
+
+  letter-spacing: 2px;
+
+}
+
+.title span {
+  color: var(--primary-color);
+}
+
+.service-card {
+  flex-direction: column;
+  transition: 0.3s;
+  overflow: hidden;
+
+}
+
+.service-card img {
+  max-width: 100%;
+  min-height: auto;
+}
+
+
+
+.service-card .icon {
+
+  background: #1c2230;
+  color: var(--primary-color);
+  transition: 0.5s all;
+
+}
+
+
+
+.service-card:hover {
+  transform: translateY(-10px);
+  border: var(--primary-color) 2px solid;
+}
+
+.service-card .icon:hover {
+  color: black;
+  background: var(--primary-color);
+}
+
+
+.service-card.highlight img {
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+
+.arrow {
+  color: var(--primary-color);
+  transition: 0.4s ease;
+}
+
+
+.arrow-top {
+
+  top: -15px;
+
+  right: -15px;
+
+}
+
+
+
+.arrow-bottom {
+
+  bottom: -15px;
+
+  left: -15px;
+
+}
+
+
+
+.service-card:hover .arrow-top {
+
+  top: 15px;
+
+  right: 15px;
+
+  opacity: 1;
+
+}
+
+.service-card:hover .arrow-bottom {
+
+  bottom: 15px;
+
+  left: 15px;
+
+  opacity: 1;
+
+}
+
+
+.slider {
+  overflow: hidden;
+}
+.slider.reverse .slide-track {
+  animation-direction: reverse;
+  
+} 
+
+.slide-track {
+  gap: 20px;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.slide-track img {
+  width: 120px;
+  height: 120px;
+  border-radius: 15px;
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+    
+
+  }
+  100% {
+    transform: translateX(-50%);
+    
+  }
+}
+
+
+.glow-line {
+ 
+  left: 0;
+  right: 0;
+  height: 6px;
+}
+
+.glow-line::before,
+.glow-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(to right, transparent,var(--primary-color), transparent);
+}
+
+.glow-line::after {
+  filter: blur(15px);
+  opacity: 0.7;
+}
+
+.glow-line.top {
+  top: 0;
+}
+
+.glow-line.bottom {
+  bottom: 0;
+}
+
+/* ==========OUT TEAM SECTION ============= */
+
+small{
+  color: white;
+}
+.color-primary{
+  color: var(--primary-color);
+}
+
+.team-img {
+  filter: grayscale(100%);
+  transition: 0.4s;
+}
+
+.team-card:hover .team-img {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+.team-card:hover .fw-bold{
+   color: var(--primary-color);
+}
+.team-card:hover .side-text{
+  color: var(--primary-color);
+}
+
+
+.side-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+/* ==============CONTACT US SECTION =============*/
+  .social-icon:hover {
+      
+      transform: translateY(-2px);
+      transition: all 0.3s ease;
+    }
+    .support-card:hover {
+     
+      transform: translateY(-3px);
+      transition: all 0.3s ease;
+    }
+    .btn-send:hover {
+      transform: translateY(-2px);
+      transition: all 0.3s ease;
+    }
+    .icon-hover:hover i {
+      transform: translateX(5px);
+      transition: transform 0.3s ease;
+    }
+   .location .fas{
+    color: var(--primary-color);
+   }
+   .mt-5 i{
+   
+    color: var(--primary-color);
+
+   }
+   .send-msg{
+    width:700px;
+    background-image: var(--primary-color);
+    
+   }
+   .send-msg i{
+    color: var(--primary-color);
+   }
+   .color-h3{
+    color: var(--primary-color);
+   }
+   /* ===============footer================ */
+   .descrip{
+    color: var(--primary-color);
+   }
